@@ -2,8 +2,6 @@
 import { findPageHeadline } from "@nuxt/content/utils";
 import type { Collections } from "@nuxt/content";
 
-definePageMeta({ layout: "docs" });
-
 const route = useRoute();
 const { $navigation: navigation } = useNuxtApp();
 
@@ -68,7 +66,7 @@ const links = computed(() => {
 </script>
 
 <template>
-  <template v-if="status === 'pending'">pendind</template>
+  <template v-if="status === 'pending'">pending</template>
   <UPage
     v-else-if="page"
     :ui="{ right: '-mx-0 sm:-mx-0 top-0 max-h-screen' }"

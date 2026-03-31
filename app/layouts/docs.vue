@@ -67,10 +67,6 @@ const navigation = computed(() => {
   </UContainer>
 
   <AppFooter />
-
-  <ClientOnly>
-    <LazyUContentSearch :files :navigation />
-  </ClientOnly>
 </template>
 
 <style lang="scss">
